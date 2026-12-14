@@ -35,7 +35,10 @@ interface LibraryValue {
   loading: boolean;
   /** Firebase is configured but the library hasn't been imported into it yet. */
   needsImport: boolean;
+  /** The database couldn't be read: the list on screen may be stale, so editing is off until a reload works. */
   error: string | null;
+  /** Reads the database again, e.g. after a failed first try. */
+  reload(): Promise<void>;
   save(books: Book[], deleteIds?: string[]): Promise<void>;
   importSeed(): Promise<void>;
 }
@@ -52,9 +55,11 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
   // its version differs from the cached copy.
   const load = useCallback(async () => {
     if (!firebaseConfig) return;
+    setLoading(true);
     try {
       const store = await import('./firestore');
       const version = await store.fetchLibraryVersion();
+      setError(null);
       if (version === null) {
         setBooks(SEED);
         setNeedsImport(true);
@@ -70,7 +75,6 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
       const fresh = await store.fetchBooks();
       writeCache({ version, books: fresh });
       setBooks(fresh);
-      setError(null);
     } catch (e) {
       console.error(e);
       setError('Couldn’t reach the database — showing the last saved copy.');
@@ -105,8 +109,8 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
   }, [load]);
 
   const value = useMemo(
-    () => ({ books, loading, needsImport, error, save, importSeed }),
-    [books, loading, needsImport, error, save, importSeed],
+    () => ({ books, loading, needsImport, error, reload: load, save, importSeed }),
+    [books, loading, needsImport, error, load, save, importSeed],
   );
   return <LibraryContext.Provider value={value}>{children}</LibraryContext.Provider>;
 }

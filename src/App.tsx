@@ -101,7 +101,7 @@ function UserMenu({ onSettings }: { onSettings: () => void }) {
 }
 
 function Books() {
-  const { books, loading, needsImport, error, importSeed } = useLibrary();
+  const { books, loading, needsImport, error, reload, importSeed } = useLibrary();
   const { configured, user, isOwner, checking } = useSession();
   const [toast, notify] = useToast();
 
@@ -149,6 +149,13 @@ function Books() {
 
   useEffect(() => {
     if (!isOwner) setReviewOnly(false);
+  }, [isOwner]);
+
+  // A first read that failed (say, before the database rules were published) is retried on sign-in.
+  const failed = Boolean(error);
+  useEffect(() => {
+    if (isOwner && failed) void reload();
+    // Deliberately keyed on sign-in alone: a retry that fails again must not loop.
   }, [isOwner]);
 
   const visible = useMemo(() => books.filter((f) => isOwner || !f.hidden), [books, isOwner]);
@@ -217,7 +224,9 @@ function Books() {
     }
   }, [bookId, openedBook, loading, tab]);
   const dialogBook = dialog && 'id' in dialog ? books.find((f) => f.id === dialog.id) ?? null : null;
-  const canEdit = isOwner && !needsImport;
+  // Without a fresh read we can't tell an empty database from an unreachable one, and a save
+  // into an empty one would skip the import of the built-in library. So no editing until it loads.
+  const canEdit = isOwner && !needsImport && !error;
   const otherCount = tab === 'read' ? toReadBase.length : readAll.length;
 
   return (
@@ -293,7 +302,17 @@ function Books() {
             Signed in as {user.email}. This list is view-only for you — only the owner can add books.
           </p>
         )}
-        {error && <p className="mt-5 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] text-muted">{error}</p>}
+        {error && (
+          <div className="mt-5 flex flex-wrap items-center gap-3 rounded-2xl bg-surface-2 px-4 py-3 text-[14px] text-muted">
+            <span className="min-w-0 flex-1">
+              {error}
+              {isOwner && ' Editing is off until it loads.'}
+            </span>
+            <Button size="sm" variant="secondary" disabled={loading} onClick={() => void reload()}>
+              {loading ? <Spinner /> : <Icon.Refresh />} Try again
+            </Button>
+          </div>
+        )}
 
         <section className="pb-6 pt-8 sm:pt-12">
           <h1 className="max-w-2xl font-display text-[30px] leading-[1.12] font-semibold tracking-tight sm:text-[42px]">
