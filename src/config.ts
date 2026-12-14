@@ -9,7 +9,14 @@ export const SITE = {
 // These values are public identifiers and safe to commit; access is enforced by
 // firestore.rules. While this is null the site runs read-only from the built-in
 // library in src/data/books.seed.json and the sign-in button is hidden.
-export const firebaseConfig: FirebaseOptions | null = null;
+export const firebaseConfig: FirebaseOptions | null = {
+  apiKey: 'AIzaSyBlK20Lz4wg4Jf0-oPeeX1u2RHJMFqrQnE',
+  authDomain: 'books-ezhdanov.firebaseapp.com',
+  projectId: 'books-ezhdanov',
+  storageBucket: 'books-ezhdanov.firebasestorage.app',
+  messagingSenderId: '576756220064',
+  appId: '1:576756220064:web:9c5715482ef4c8f17c49c5',
+};
 
 export const DEFAULT_MODEL = 'anthropic/claude-haiku-5.5';
 
