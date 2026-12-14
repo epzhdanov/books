@@ -15,7 +15,7 @@ A sibling of [movies.ezhdanov.com](https://github.com/epzhdanov/movies): same de
 | **Open Library** (open API) | Confirms the book and supplies the readers' rating (1–5), page count and cover. Wikipedia is the cover fallback. |
 
 Until `firebaseConfig` is filled in `src/config.ts`, the site runs read-only from the built-in library
-(`src/data/books.seed.json`, empty by default) and the sign-in button is hidden.
+(`src/data/books.seed.json`) and the sign-in button is hidden.
 
 Visitors' browsers cache the list and only re-download it when `meta/library.version` changes, so a page
 view usually costs one Firestore read (free tier: 50,000/day).
@@ -34,7 +34,7 @@ view usually costs one Firestore read (free tier: 50,000/day).
    `CNAME  books  →  epzhdanov.github.io`.
 4. **OpenRouter** — create a key at [openrouter.ai/settings/keys](https://openrouter.ai/settings/keys) (set a monthly
    credit limit), then on the site: *Sign in → avatar → Settings → paste key → Test → Save*.
-5. **Create the library** — the first time you sign in, click *Create library*.
+5. **Import** — the first time you sign in, click *Import library* to copy the built-in books into Firestore.
 
 ## Using it
 
@@ -62,3 +62,6 @@ npm run dev          # http://localhost:5173
 Open `http://localhost:5173/?owner` to act as the owner locally: saves stay in memory and AI lookups use a
 mock model backed by real Open Library data (dev server only — stripped from production builds). In the mock,
 write one book per line as `Title / Author`.
+
+`data/curated.json` is the hand-curated import (identification, descriptions, who recommended what).
+`npm run enrich` rebuilds `src/data/books.seed.json` from it with Open Library ids, ratings, page counts and covers.

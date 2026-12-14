@@ -1,1 +1,1296 @@
-[]
+[
+ {
+  "id": "OL9354622W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Верун",
+  "note": "с детьми",
+  "originalTitle": "Åtte små, to store og en lastebil",
+  "englishTitle": "Eight Children and a Truck",
+  "russianTitle": "Папа, мама, бабушка, восемь детей и грузовик",
+  "originalLanguage": "no",
+  "year": 1957,
+  "kind": "fiction",
+  "genres": [
+   "Children",
+   "Humor"
+  ],
+  "authors": [
+   "Anne-Cath. Vestly"
+  ],
+  "pages": null,
+  "olId": "OL9354622W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/13196075-M.jpg",
+  "description": "A cheerful Norwegian classic about a family of eight children squeezed into a tiny city flat, and the small truck that feeds them all.",
+  "addedAt": "2026-12-14T11:23:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "папа, мама, бабушка, восемь детей и грузовик - верун с детьми"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL17357767W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Algorithms to Live By",
+  "englishTitle": "Algorithms to Live By",
+  "russianTitle": "Алгоритмы для жизни",
+  "originalLanguage": "en",
+  "year": 2016,
+  "kind": "nonfiction",
+  "genres": [
+   "Science",
+   "Psychology",
+   "Technology"
+  ],
+  "authors": [
+   "Brian Christian",
+   "Tom Griffiths"
+  ],
+  "pages": 359,
+  "olId": "OL17357767W",
+  "olRating": 4,
+  "cover": "https://covers.openlibrary.org/b/id/8042539-M.jpg",
+  "description": "How computer-science ideas — optimal stopping, caching, scheduling — can guide everyday decisions like when to stop searching or how to sort your to-do list.",
+  "addedAt": "2026-12-14T11:24:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Algorithms to live by"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "amazon-wishlist",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Amazon wishlist",
+  "englishTitle": "Amazon wishlist",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": null,
+  "kind": "fiction",
+  "genres": [],
+  "authors": [],
+  "pages": null,
+  "olId": null,
+  "olRating": null,
+  "cover": null,
+  "description": null,
+  "addedAt": "2026-12-14T11:25:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "https://www.amazon.in/hz/wishlist/ls/14W7KR36Q9Y6B"
+  ],
+  "needsReview": true,
+  "reviewNote": "A link to an Amazon wishlist — open it and add the books from it one by one.",
+  "hidden": true
+ },
+ {
+  "id": "OL17837119W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "12 Rules for Life",
+  "englishTitle": "12 Rules for Life",
+  "russianTitle": "12 правил жизни",
+  "originalLanguage": "en",
+  "year": 2018,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Psychology",
+   "Philosophy"
+  ],
+  "authors": [
+   "Jordan B. Peterson"
+  ],
+  "pages": 480,
+  "olId": "OL17837119W",
+  "olRating": 3.8,
+  "cover": "https://covers.openlibrary.org/b/id/8131760-M.jpg",
+  "description": "A clinical psychologist’s twelve blunt principles for taking responsibility and finding meaning, mixing myth, religion and research.",
+  "addedAt": "2026-12-14T11:26:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Джордан питерсон. 12 правил жизни"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL2693772W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Confessions of an Economic Hit Man",
+  "englishTitle": "Confessions of an Economic Hit Man",
+  "russianTitle": "Исповедь экономического убийцы",
+  "originalLanguage": "en",
+  "year": 2004,
+  "kind": "nonfiction",
+  "genres": [
+   "Memoir",
+   "Economics",
+   "Politics"
+  ],
+  "authors": [
+   "John Perkins"
+  ],
+  "pages": 295,
+  "olId": "OL2693772W",
+  "olRating": 3.5,
+  "cover": "https://covers.openlibrary.org/b/id/13977093-M.jpg",
+  "description": "A former consultant’s account of how he says he talked developing countries into huge loans that left them indebted to US interests.",
+  "addedAt": "2026-12-14T11:27:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "https://ru.m.wikipedia.org/wiki/Исповедь_экономического_убийцы"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL8512896W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Гибель империи",
+  "englishTitle": "Collapse of an Empire",
+  "russianTitle": "Гибель империи",
+  "originalLanguage": "ru",
+  "year": 2006,
+  "kind": "nonfiction",
+  "genres": [
+   "History",
+   "Economics",
+   "Politics"
+  ],
+  "authors": [
+   "Егор Гайдар"
+  ],
+  "pages": 326,
+  "olId": "OL8512896W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/1548894-M.jpg",
+  "description": "Yegor Gaidar on why the Soviet Union fell apart: oil dependence, grain imports and an economy that ran out of options.",
+  "addedAt": "2026-12-14T11:28:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Гибель империи гайдар"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL468384W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "The Curious Case of Benjamin Button",
+  "englishTitle": "The Curious Case of Benjamin Button",
+  "russianTitle": "Загадочная история Бенджамина Баттона",
+  "originalLanguage": "en",
+  "year": 1922,
+  "kind": "fiction",
+  "genres": [
+   "Short Stories",
+   "Classics",
+   "Fantasy"
+  ],
+  "authors": [
+   "F. Scott Fitzgerald"
+  ],
+  "pages": 49,
+  "olId": "OL468384W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/7460537-M.jpg",
+  "description": "Fitzgerald’s short story about a man born old who grows younger every year while everyone around him ages the usual way.",
+  "addedAt": "2026-12-14T11:29:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "История бенджамина баттона"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL8748041W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Олег Рагинский",
+  "note": null,
+  "originalTitle": "Who",
+  "englishTitle": "Who",
+  "russianTitle": "Кто. Решите вашу проблему номер один",
+  "originalLanguage": "en",
+  "year": 2008,
+  "kind": "nonfiction",
+  "genres": [
+   "Business"
+  ],
+  "authors": [
+   "Geoff Smart",
+   "Randy Street"
+  ],
+  "pages": 188,
+  "olId": "OL8748041W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/10256089-M.jpg",
+  "description": "A step-by-step method for hiring: define the role with a scorecard, source widely, interview in a fixed structure, and sell the best candidates.",
+  "addedAt": "2026-12-14T11:30:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "who"
+  ],
+  "needsReview": true,
+  "reviewNote": "Written down only as “who” — matched to “Who: The A Method for Hiring”. Check it’s the right one.",
+  "hidden": false
+ },
+ {
+  "id": "OL19746884W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Олег Рагинский",
+  "note": null,
+  "originalTitle": "Measure What Matters",
+  "englishTitle": "Measure What Matters",
+  "russianTitle": "Измеряйте самое важное",
+  "originalLanguage": "en",
+  "year": 2018,
+  "kind": "nonfiction",
+  "genres": [
+   "Business"
+  ],
+  "authors": [
+   "John Doerr"
+  ],
+  "pages": 320,
+  "olId": "OL19746884W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/9254540-M.jpg",
+  "description": "John Doerr on OKRs — objectives and key results — and how Google, Intel and the Gates Foundation used them to focus and grow.",
+  "addedAt": "2026-12-14T11:31:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Measure what matters"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL20152976W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Олег Рагинский",
+  "note": null,
+  "originalTitle": "Trillion Dollar Coach",
+  "englishTitle": "Trillion Dollar Coach",
+  "russianTitle": "Тренер на триллион долларов",
+  "originalLanguage": "en",
+  "year": 2019,
+  "kind": "nonfiction",
+  "genres": [
+   "Business",
+   "Biography"
+  ],
+  "authors": [
+   "Eric Schmidt",
+   "Jonathan Rosenberg",
+   "Alan Eagle"
+  ],
+  "pages": 240,
+  "olId": "OL20152976W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/8797805-M.jpg",
+  "description": "The leadership lessons of Bill Campbell, the former football coach who mentored Steve Jobs, Larry Page and much of Silicon Valley.",
+  "addedAt": "2026-12-14T11:32:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Trillion dollar coach"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL93082W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Divina Commedia",
+  "englishTitle": "The Divine Comedy",
+  "russianTitle": "Божественная комедия",
+  "originalLanguage": "it",
+  "year": 1320,
+  "kind": "poetry",
+  "genres": [
+   "Classics",
+   "Poetry"
+  ],
+  "authors": [
+   "Dante Alighieri"
+  ],
+  "pages": 503,
+  "olId": "OL93082W",
+  "olRating": 4,
+  "cover": "https://covers.openlibrary.org/b/id/11621024-M.jpg",
+  "description": "Dante’s journey through Hell, Purgatory and Paradise, guided by Virgil and Beatrice — the founding epic of Italian literature.",
+  "addedAt": "2026-12-14T11:33:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Данте божественная комедия"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL20218027W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Tarek, Henry",
+  "note": "about drugs",
+  "originalTitle": "Stealing Fire",
+  "englishTitle": "Stealing Fire",
+  "russianTitle": "Похищая огонь",
+  "originalLanguage": "en",
+  "year": 2017,
+  "kind": "nonfiction",
+  "genres": [
+   "Science",
+   "Psychology"
+  ],
+  "authors": [
+   "Steven Kotler",
+   "Jamie Wheal"
+  ],
+  "pages": 304,
+  "olId": "OL20218027W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/8869810-M.jpg",
+  "description": "How Navy SEALs, Silicon Valley and scientists use altered states — flow, meditation, psychedelics — to boost performance and creativity.",
+  "addedAt": "2026-12-14T11:34:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Stealing fire (Tarek, Henry) about drugs"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL20159801W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Henry",
+  "note": null,
+  "originalTitle": "How to Change Your Mind",
+  "englishTitle": "How to Change Your Mind",
+  "russianTitle": "Мир иной",
+  "originalLanguage": "en",
+  "year": 2018,
+  "kind": "nonfiction",
+  "genres": [
+   "Science",
+   "Psychology",
+   "Health"
+  ],
+  "authors": [
+   "Michael Pollan"
+  ],
+  "pages": 480,
+  "olId": "OL20159801W",
+  "olRating": 3.4,
+  "cover": "https://covers.openlibrary.org/b/id/8805168-M.jpg",
+  "description": "Michael Pollan on the new science of psychedelics: their history, his own guided trips, and what they may do for depression, addiction and dying.",
+  "addedAt": "2026-12-14T11:35:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "How to change your mind (Henry)"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL276558W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Guns, Germs, and Steel",
+  "englishTitle": "Guns, Germs, and Steel",
+  "russianTitle": "Ружья, микробы и сталь",
+  "originalLanguage": "en",
+  "year": 1997,
+  "kind": "nonfiction",
+  "genres": [
+   "History",
+   "Science",
+   "Society"
+  ],
+  "authors": [
+   "Jared Diamond"
+  ],
+  "pages": 528,
+  "olId": "OL276558W",
+  "olRating": 4.1,
+  "cover": "https://covers.openlibrary.org/b/id/7884018-M.jpg",
+  "description": "Why some societies conquered others: Jared Diamond argues geography, crops and domesticable animals — not biology — set continents on different paths.",
+  "addedAt": "2026-12-14T11:36:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Guns germs and steel book"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL527464W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Stanford profs",
+  "note": "и от дядьки PE млрд",
+  "originalTitle": "Think and Grow Rich",
+  "englishTitle": "Think and Grow Rich",
+  "russianTitle": "Думай и богатей",
+  "originalLanguage": "en",
+  "year": 1937,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Business"
+  ],
+  "authors": [
+   "Napoleon Hill"
+  ],
+  "pages": 256,
+  "olId": "OL527464W",
+  "olRating": 4,
+  "cover": "https://covers.openlibrary.org/b/id/14542536-M.jpg",
+  "description": "The 1937 self-help classic: thirteen principles of success distilled from interviews with Carnegie, Ford and other tycoons of the era.",
+  "addedAt": "2026-12-14T11:37:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Thinking grow rich - stanford proffs",
+   "think and grow rich. napoleon hill. and the road less travelled это от дядьки PE млрд"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL99079W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Stanford profs",
+  "note": null,
+  "originalTitle": "Psycho-Cybernetics",
+  "englishTitle": "Psycho-Cybernetics",
+  "russianTitle": "Психокибернетика",
+  "originalLanguage": "en",
+  "year": 1960,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Psychology"
+  ],
+  "authors": [
+   "Maxwell Maltz"
+  ],
+  "pages": 270,
+  "olId": "OL99079W",
+  "olRating": 4.2,
+  "cover": "https://covers.openlibrary.org/b/id/14428293-M.jpg",
+  "description": "A plastic surgeon’s influential idea that self-image steers behaviour, and that visualisation can reprogram it toward your goals.",
+  "addedAt": "2026-12-14T11:38:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Psychocybernetics - stanford proffs"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL16943215W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Power",
+  "englishTitle": "Power",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": 2010,
+  "kind": "nonfiction",
+  "genres": [
+   "Business",
+   "Psychology"
+  ],
+  "authors": [
+   "Jeffrey Pfeffer"
+  ],
+  "pages": 273,
+  "olId": "OL16943215W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/9701266-M.jpg",
+  "description": "A Stanford professor’s unsentimental guide to how power is really won and kept in organisations, and why merit alone is not enough.",
+  "addedAt": "2026-12-14T11:39:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "jeff pfeffer power book"
+  ],
+  "needsReview": true,
+  "reviewNote": "Pfeffer has several books on power — matched to “Power: Why Some People Have It — and Others Don’t” (2010). It could also be “7 Rules of Power” (2022).",
+  "hidden": false
+ },
+ {
+  "id": "OL20033319W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Designing Your Life",
+  "englishTitle": "Designing Your Life",
+  "russianTitle": "Дизайн вашей жизни",
+  "originalLanguage": "en",
+  "year": 2016,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Business"
+  ],
+  "authors": [
+   "Bill Burnett",
+   "Dave Evans"
+  ],
+  "pages": 256,
+  "olId": "OL20033319W",
+  "olRating": 3.3,
+  "cover": "https://covers.openlibrary.org/b/id/8760239-M.jpg",
+  "description": "Two Stanford design teachers apply design thinking — prototyping, reframing, testing — to building a career and a life you like.",
+  "addedAt": "2026-12-14T11:40:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "NY Times bestseller Designing Your Life evans"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL24198548W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": "bad one",
+  "originalTitle": "Connect",
+  "englishTitle": "Connect",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": 2021,
+  "kind": "nonfiction",
+  "genres": [
+   "Psychology",
+   "Self-Help",
+   "Business"
+  ],
+  "authors": [
+   "David Bradford",
+   "Carole Robin"
+  ],
+  "pages": 352,
+  "olId": "OL24198548W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/10635162-M.jpg",
+  "description": "Lessons from Stanford’s famous Interpersonal Dynamics course on building deeper, more honest relationships at work and at home.",
+  "addedAt": "2026-12-14T11:41:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Connect interpersonal dynamics. bad one"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL20010115W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Sebastian",
+  "note": null,
+  "originalTitle": "Prisoners of Geography",
+  "englishTitle": "Prisoners of Geography",
+  "russianTitle": "Узники географии",
+  "originalLanguage": "en",
+  "year": 2015,
+  "kind": "nonfiction",
+  "genres": [
+   "Politics",
+   "History",
+   "Society"
+  ],
+  "authors": [
+   "Tim Marshall"
+  ],
+  "pages": 290,
+  "olId": "OL20010115W",
+  "olRating": 3.8,
+  "cover": "https://covers.openlibrary.org/b/id/8900233-M.jpg",
+  "description": "Ten maps that explain world politics: how mountains, rivers and seas constrain what Russia, China, the US and others can do.",
+  "addedAt": "2026-12-14T11:42:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Prisoners of geography book from Sebastian"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL5727686W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "The Power of Now",
+  "englishTitle": "The Power of Now",
+  "russianTitle": "Сила настоящего",
+  "originalLanguage": "en",
+  "year": 1997,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Religion",
+   "Philosophy"
+  ],
+  "authors": [
+   "Eckhart Tolle"
+  ],
+  "pages": 224,
+  "olId": "OL5727686W",
+  "olRating": 3.9,
+  "cover": "https://covers.openlibrary.org/b/id/551262-M.jpg",
+  "description": "Eckhart Tolle’s guide to living in the present moment and stepping back from the constant voice of the mind.",
+  "addedAt": "2026-12-14T11:43:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "The Power of Now"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL5749847W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Outliers",
+  "englishTitle": "Outliers",
+  "russianTitle": "Гении и аутсайдеры",
+  "originalLanguage": "en",
+  "year": 2008,
+  "kind": "nonfiction",
+  "genres": [
+   "Psychology",
+   "Society",
+   "Business"
+  ],
+  "authors": [
+   "Malcolm Gladwell"
+  ],
+  "pages": 320,
+  "olId": "OL5749847W",
+  "olRating": 4,
+  "cover": "https://covers.openlibrary.org/b/id/10021591-M.jpg",
+  "description": "Malcolm Gladwell on what really makes high achievers: birth dates, culture, luck and ten thousand hours of practice.",
+  "addedAt": "2026-12-14T11:44:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Книга outliers Gladwell"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "книга-додсона",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Книга Додсона",
+  "englishTitle": null,
+  "russianTitle": "Книга Додсона",
+  "originalLanguage": "ru",
+  "year": null,
+  "kind": "fiction",
+  "genres": [],
+  "authors": [],
+  "pages": null,
+  "olId": null,
+  "olRating": null,
+  "cover": null,
+  "description": null,
+  "addedAt": "2026-12-14T11:45:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Книга Додсона"
+  ],
+  "needsReview": true,
+  "reviewNote": "Only “the Dodson book” is written down — which book and which Dodson? Add the title or use Fix with AI.",
+  "hidden": true
+ },
+ {
+  "id": "OL35744302W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Think Faster, Talk Smarter",
+  "englishTitle": "Think Faster, Talk Smarter",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": 2023,
+  "kind": "nonfiction",
+  "genres": [
+   "Business",
+   "Self-Help"
+  ],
+  "authors": [
+   "Matt Abrahams"
+  ],
+  "pages": 256,
+  "olId": "OL35744302W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/14590000-M.jpg",
+  "description": "A Stanford lecturer’s methods for speaking well on the spot — in Q&As, small talk, toasts and feedback — when there’s no time to prepare.",
+  "addedAt": "2026-12-14T11:46:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "https://www.simonandschuster.com/books/Think-Faster-Talk-Smarter/Matt-Abrahams/9781668010303"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL1317211W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Τὰ εἰς ἑαυτόν",
+  "englishTitle": "Meditations",
+  "russianTitle": "Размышления",
+  "originalLanguage": "el",
+  "year": 180,
+  "kind": "nonfiction",
+  "genres": [
+   "Philosophy",
+   "Classics"
+  ],
+  "authors": [
+   "Marcus Aurelius"
+  ],
+  "pages": 204,
+  "olId": "OL1317211W",
+  "olRating": 4.1,
+  "cover": "https://covers.openlibrary.org/b/id/211529-M.jpg",
+  "description": "The private notebooks of a Roman emperor: Stoic reminders to himself on duty, mortality and keeping a steady mind.",
+  "addedAt": "2026-12-14T11:47:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Meditations marcus aurelius"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "thank-you-dear-universe-x",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "Thank You, Dear Universe",
+  "englishTitle": "Thank You, Dear Universe",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": null,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help"
+  ],
+  "authors": [
+   "Anjana Gill"
+  ],
+  "pages": null,
+  "olId": null,
+  "olRating": null,
+  "cover": null,
+  "description": "Anjana Gill’s short book on gratitude and trusting the universe to bring what you ask for.",
+  "addedAt": "2026-12-14T11:48:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "thank you dear universe anjana gill"
+  ],
+  "needsReview": true,
+  "reviewNote": "Not found in Open Library — check the details.",
+  "hidden": false
+ },
+ {
+  "id": "нефть",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Вова",
+  "note": null,
+  "originalTitle": "Нефть",
+  "englishTitle": null,
+  "russianTitle": "Нефть",
+  "originalLanguage": "ru",
+  "year": null,
+  "kind": "fiction",
+  "genres": [],
+  "authors": [],
+  "pages": null,
+  "olId": null,
+  "olRating": null,
+  "cover": null,
+  "description": null,
+  "addedAt": "2026-12-14T11:49:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Нефть. Книга - вова"
+  ],
+  "needsReview": true,
+  "reviewNote": "Only “Нефть. Книга” is written down. Possibly Daniel Yergin’s “The Prize” (Добыча) — check with Вова or use Fix with AI.",
+  "hidden": true
+ },
+ {
+  "id": "OL7980369W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Капитанская дочка",
+  "englishTitle": "The Captain's Daughter",
+  "russianTitle": "Капитанская дочка",
+  "originalLanguage": "ru",
+  "year": 1836,
+  "kind": "fiction",
+  "genres": [
+   "Classics",
+   "Historical Fiction"
+  ],
+  "authors": [
+   "Александр Пушкин"
+  ],
+  "pages": 220,
+  "olId": "OL7980369W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/893480-M.jpg",
+  "description": "Pushkin’s short novel of a young officer caught up in the Pugachev rebellion, where a small kindness to a stranger ends up saving his life.",
+  "addedAt": "2026-12-14T11:50:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Капитанская дочка"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL267174W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Смерть Ивана Ильича",
+  "englishTitle": "The Death of Ivan Ilyich",
+  "russianTitle": "Смерть Ивана Ильича",
+  "originalLanguage": "ru",
+  "year": 1886,
+  "kind": "fiction",
+  "genres": [
+   "Classics",
+   "Literary Fiction"
+  ],
+  "authors": [
+   "Лев Толстой"
+  ],
+  "pages": 93,
+  "olId": "OL267174W",
+  "olRating": 4.1,
+  "cover": "https://covers.openlibrary.org/b/id/419697-M.jpg",
+  "description": "Tolstoy’s novella about a successful judge who falls fatally ill and realises his proper, comfortable life may not have been a real one.",
+  "addedAt": "2026-12-14T11:51:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "смерть ивана ильича"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL258319W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Театральный роман",
+  "englishTitle": "A Dead Man's Memoir",
+  "russianTitle": "Театральный роман",
+  "originalLanguage": "ru",
+  "year": 1965,
+  "kind": "fiction",
+  "genres": [
+   "Classics",
+   "Humor"
+  ],
+  "authors": [
+   "Михаил Булгаков"
+  ],
+  "pages": 176,
+  "olId": "OL258319W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/12866508-M.jpg",
+  "description": "Bulgakov’s unfinished satire of the Moscow Art Theatre: a failed novelist turns playwright and is swallowed by backstage intrigue.",
+  "addedAt": "2026-12-14T11:52:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "театральный роман"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL20812466W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Обитаемый остров",
+  "englishTitle": "The Inhabited Island",
+  "russianTitle": "Обитаемый остров",
+  "originalLanguage": "ru",
+  "year": 1969,
+  "kind": "fiction",
+  "genres": [
+   "Sci-Fi",
+   "Classics"
+  ],
+  "authors": [
+   "Аркадий Стругацкий",
+   "Борис Стругацкий"
+  ],
+  "pages": 416,
+  "olId": "OL20812466W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/10113077-M.jpg",
+  "description": "A young Earthman crash-lands on a planet whose rulers control the population with broadcast rays, and joins the underground.",
+  "addedAt": "2026-12-14T11:53:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "обитаемый остров"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "жена-машиниста-1940",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Жена машиниста",
+  "englishTitle": null,
+  "russianTitle": "Жена машиниста",
+  "originalLanguage": "ru",
+  "year": 1940,
+  "kind": "fiction",
+  "genres": [
+   "Short Stories",
+   "Classics"
+  ],
+  "authors": [
+   "Андрей Платонов"
+  ],
+  "pages": null,
+  "olId": null,
+  "olRating": null,
+  "cover": null,
+  "description": "A short story by Andrei Platonov about an ageing engine driver, his wife and the quiet loneliness of their life by the railway.",
+  "addedAt": "2026-12-14T11:54:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "жена машиниста"
+  ],
+  "needsReview": true,
+  "reviewNote": "Matched to Andrei Platonov’s short story. Check it’s the one Arkhangelsky meant.",
+  "hidden": false
+ },
+ {
+  "id": "OL258301W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Архангельский",
+  "note": "из интервью Дудя",
+  "originalTitle": "Доктор Живаго",
+  "englishTitle": "Doctor Zhivago",
+  "russianTitle": "Доктор Живаго",
+  "originalLanguage": "ru",
+  "year": 1957,
+  "kind": "fiction",
+  "genres": [
+   "Classics",
+   "Historical Fiction",
+   "Romance"
+  ],
+  "authors": [
+   "Борис Пастернак"
+  ],
+  "pages": 559,
+  "olId": "OL258301W",
+  "olRating": 3.6,
+  "cover": "https://covers.openlibrary.org/b/id/1045432-M.jpg",
+  "description": "Pasternak’s novel of a poet-doctor and his love for Lara, carried through revolution and civil war in Russia.",
+  "addedAt": "2026-12-14T11:55:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "доктор живаго"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL2868914W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Дядька PE млрд",
+  "note": null,
+  "originalTitle": "The Road Less Traveled",
+  "englishTitle": "The Road Less Traveled",
+  "russianTitle": "Непроторённая дорога",
+  "originalLanguage": "en",
+  "year": 1978,
+  "kind": "nonfiction",
+  "genres": [
+   "Self-Help",
+   "Psychology"
+  ],
+  "authors": [
+   "M. Scott Peck"
+  ],
+  "pages": 316,
+  "olId": "OL2868914W",
+  "olRating": 4.1,
+  "cover": "https://covers.openlibrary.org/b/id/4434829-M.jpg",
+  "description": "A psychiatrist on discipline, love and spiritual growth, starting from the plain premise that life is difficult.",
+  "addedAt": "2026-12-14T11:56:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "think and grow rich. napoleon hill. and the road less travelled это от дядьки PE млрд"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL16818208W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": null,
+  "note": null,
+  "originalTitle": "The Hard Thing About Hard Things",
+  "englishTitle": "The Hard Thing About Hard Things",
+  "russianTitle": "Легко не будет",
+  "originalLanguage": "en",
+  "year": 2014,
+  "kind": "nonfiction",
+  "genres": [
+   "Business",
+   "Memoir"
+  ],
+  "authors": [
+   "Ben Horowitz"
+  ],
+  "pages": 145,
+  "olId": "OL16818208W",
+  "olRating": 3.8,
+  "cover": "https://covers.openlibrary.org/b/id/7279515-M.jpg",
+  "description": "Ben Horowitz’s candid advice for founders on the parts of running a company nobody prepares you for: layoffs, near-bankruptcy, firing friends.",
+  "addedAt": "2026-12-14T11:57:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "the hard things about hard things - horowitz."
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL42542614W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Вера Игнатьева",
+  "note": null,
+  "originalTitle": "All the Way to the River",
+  "englishTitle": "All the Way to the River",
+  "russianTitle": null,
+  "originalLanguage": "en",
+  "year": 2025,
+  "kind": "nonfiction",
+  "genres": [
+   "Memoir"
+  ],
+  "authors": [
+   "Elizabeth Gilbert"
+  ],
+  "pages": 368,
+  "olId": "OL42542614W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/15122065-M.jpg",
+  "description": "Elizabeth Gilbert’s memoir of her love for her partner Rayya Elias, through Rayya’s terminal illness, addiction and Gilbert’s own recovery.",
+  "addedAt": "2026-12-14T11:58:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "All the Way to the River by Elizabeth Gilbert — https://www.goodreads.com/book/show/223405886-all-the-way-to-the-river"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL1209310W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Катя",
+  "note": "Гилфорд, Юлина подруга",
+  "originalTitle": "Die Nacht von Lissabon",
+  "englishTitle": "The Night in Lisbon",
+  "russianTitle": "Ночь в Лиссабоне",
+  "originalLanguage": "de",
+  "year": 1962,
+  "kind": "fiction",
+  "genres": [
+   "Classics",
+   "Historical Fiction"
+  ],
+  "authors": [
+   "Erich Maria Remarque"
+  ],
+  "pages": 287,
+  "olId": "OL1209310W",
+  "olRating": null,
+  "cover": "https://covers.openlibrary.org/b/id/291247-M.jpg",
+  "description": "In 1942 Lisbon a refugee offers a stranger two tickets to America in exchange for one night of listening to his story of love and escape.",
+  "addedAt": "2026-12-14T11:59:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Ночь в лиссабоне ремарк - гилфорд юлина подруга катя"
+  ],
+  "needsReview": false,
+  "reviewNote": null,
+  "hidden": false
+ },
+ {
+  "id": "OL3902892W",
+  "status": "toread",
+  "myRating": null,
+  "recommendedBy": "Charlie Munger",
+  "note": null,
+  "originalTitle": "Influence",
+  "englishTitle": "Influence",
+  "russianTitle": "Психология влияния",
+  "originalLanguage": "en",
+  "year": 1984,
+  "kind": "nonfiction",
+  "genres": [
+   "Psychology",
+   "Business"
+  ],
+  "authors": [
+   "Robert Cialdini"
+  ],
+  "pages": 287,
+  "olId": "OL3902892W",
+  "olRating": 4,
+  "cover": "https://covers.openlibrary.org/b/id/431011-M.jpg",
+  "description": "Robert Cialdini’s six principles of persuasion — reciprocity, commitment, social proof, liking, authority, scarcity — and how to resist them.",
+  "addedAt": "2026-12-14T12:00:00.000Z",
+  "readAt": null,
+  "source": "import",
+  "sourceText": [
+   "Robert cialdini - reco by charlie munger"
+  ],
+  "needsReview": true,
+  "reviewNote": "Only the author was written down — matched to “Influence”, the Cialdini book Charlie Munger recommended.",
+  "hidden": false
+ }
+]

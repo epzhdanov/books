@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "enrich": "node scripts/enrich-seed.mjs"
   },
   "dependencies": {
     "firebase": "13.0.0",
